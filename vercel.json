@@ -5,6 +5,7 @@
       "config": { "distDir": "dist/env-collisions/browser" } }
   ],
   "routes": [
+    { "handle": "filesystem" },
     { "src": "/(.*)", "dest": "/index.html" }
   ]
 }
